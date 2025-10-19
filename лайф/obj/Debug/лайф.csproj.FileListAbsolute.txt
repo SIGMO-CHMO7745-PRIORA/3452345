@@ -1,0 +1,10 @@
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\bin\Debug\лайф.exe.config
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\bin\Debug\лайф.exe
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\bin\Debug\лайф.pdb
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\obj\Debug\лайф.csproj.AssemblyReference.cache
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\obj\Debug\лайф.Form1.resources
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\obj\Debug\лайф.Properties.Resources.resources
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\obj\Debug\лайф.csproj.GenerateResource.cache
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\obj\Debug\лайф.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\obj\Debug\лайф.exe
+C:\Users\user\Documents\Александр Швецов\лайф\лайф\obj\Debug\лайф.pdb
